@@ -1012,7 +1012,7 @@ All sessions are hosted on the official YouTube channel [**@nubenetes**](https:/
 
 | Format | Title / Episode | Focus / Core Engineering Domain | Language | Duration | Direct YouTube Link |
 | :---: | :--- | :--- | :---: | :---: | :--- |
-| 🎙️ **Podcast** | [**Azure Verified Modules Replace Monolithic Architectures**](https://www.youtube.com/watch?v=5Z-TFcl8uGs) | **IaC Architecture & Modular Shift**: Monolith retirement, AVM pattern modules, ALZ Library decoupling, and AzAPI schema validation | 🇬🇧 English *(CC 20+)* | `38:28` | [▶️ Watch Podcast](https://www.youtube.com/watch?v=5Z-TFcl8uGs) |
+| 🎙️ **Podcast** | [**Azure Verified Modules Replace Monolithic Architectures**](https://www.youtube.com/watch?v=eD81hI_Xi28) | **IaC Architecture & Modular Shift**: Monolith retirement, AVM pattern modules, ALZ Library decoupling, and AzAPI schema validation | 🇬🇧 English *(CC 20+)* | `38:28` | [▶️ Watch Podcast](https://www.youtube.com/watch?v=eD81hI_Xi28) |
 | 🎙️ **Podcast** | [**La nueva arquitectura de Azure Landing Zones**](https://www.youtube.com/watch?v=BKkvEATTGfo) | **Arquitectura Conceptual & Analogía Llave Maestra**: Masterclass en español sobre gobernanza multi-suscripción, llaves maestras vs permisos granulares y transición AVM | 🇪🇸 Spanish *(CC 20+)* | `25:54` | [▶️ Watch Podcast](https://www.youtube.com/watch?v=BKkvEATTGfo) |
 
 #### 5.1.2 📽️ Deep-Dive Architectural Video Guides (12 Episodes)
@@ -1068,7 +1068,7 @@ All sessions are hosted on the official YouTube channel [**@nubenetes**](https:/
 ### 5.2 Section A: Architectural Podcasts & Long-Form Masterclasses (2 Sessions)
 
 #### 5.2.1 Azure Verified Modules Replace Monolithic Architectures (38:28)
-- 🔗 **Direct URL**: [https://www.youtube.com/watch?v=5Z-TFcl8uGs](https://www.youtube.com/watch?v=5Z-TFcl8uGs)
+- 🔗 **Direct URL**: [https://www.youtube.com/watch?v=eD81hI_Xi28](https://www.youtube.com/watch?v=eD81hI_Xi28)
 - ⏱️ **Duration**: 38:28 | 🌐 **Language**: 🇬🇧 English *(CC 20+)*
 - 🏷️ **Domain**: IaC Architecture, Monolith Retirement, Composable AVM Modules, ALZ Library, AzAPI Provider
 - 📝 **Technical Overview**:
