@@ -1013,7 +1013,7 @@ All sessions are hosted on the official YouTube channel [**@nubenetes**](https:/
 | Format | Title / Episode | Focus / Core Engineering Domain | Language | Duration | Direct YouTube Link |
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | 🎙️ **Podcast** | [**Azure Verified Modules Replace Monolithic Architectures**](https://www.youtube.com/watch?v=eD81hI_Xi28) | **IaC Architecture & Modular Shift**: Monolith retirement, AVM pattern modules, ALZ Library decoupling, and AzAPI schema validation | 🇬🇧 English *(CC 20+)* | `38:28` | [▶️ Watch Podcast](https://www.youtube.com/watch?v=eD81hI_Xi28) |
-| 🎙️ **Podcast** | [**La nueva arquitectura de Azure Landing Zones**](https://www.youtube.com/watch?v=BKkvEATTGfo) | **Arquitectura Conceptual & Analogía Llave Maestra**: Masterclass en español sobre gobernanza multi-suscripción, llaves maestras vs permisos granulares y transición AVM | 🇪🇸 Spanish *(CC 20+)* | `25:54` | [▶️ Watch Podcast](https://www.youtube.com/watch?v=BKkvEATTGfo) |
+| 🎙️ **Podcast** | [**La nueva arquitectura de Azure Landing Zones**](https://www.youtube.com/watch?v=cby_y52Z_1I) | **Arquitectura Conceptual & Analogía Llave Maestra**: Masterclass en español sobre gobernanza multi-suscripción, llaves maestras vs permisos granulares y transición AVM | 🇪🇸 Spanish *(CC 20+)* | `25:54` | [▶️ Watch Podcast](https://www.youtube.com/watch?v=cby_y52Z_1I) |
 
 #### 5.1.2 📽️ Deep-Dive Architectural Video Guides (12 Episodes)
 
@@ -1075,7 +1075,7 @@ All sessions are hosted on the official YouTube channel [**@nubenetes**](https:/
 > Comprehensive architectural masterclass podcast exploring the fundamental shift in Azure Infrastructure as Code: the retirement and archiving of the legacy monolithic `terraform-azurerm-caf-enterprise-scale` module on August 1, 2026, and the industry-wide transition to composable Azure Verified Modules (AVM). Analyzes the operational and blast-radius challenges of monolithic state files, the architectural decoupling of policy definitions into the versioned ALZ Library (`2026.10.0`), plan-time schema validation with the AzAPI provider, and lifecycle management for enterprise-scale platforms.
 
 #### 5.2.2 La nueva arquitectura de Azure Landing Zones (25:54)
-- 🔗 **Direct URL**: [https://www.youtube.com/watch?v=BKkvEATTGfo](https://www.youtube.com/watch?v=BKkvEATTGfo)
+- 🔗 **Direct URL**: [https://www.youtube.com/watch?v=cby_y52Z_1I](https://www.youtube.com/watch?v=cby_y52Z_1I)
 - ⏱️ **Duration**: 25:54 | 🌐 **Language**: 🇪🇸 Spanish *(CC 20+)*
 - 🏷️ **Domain**: Arquitectura Conceptual, Analogía Llave Maestra vs Permisos Granulares, Transición AVM, Gobernanza Multi-Suscripción
 - 📝 **Technical Overview**:
