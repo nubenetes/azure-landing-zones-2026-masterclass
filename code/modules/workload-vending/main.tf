@@ -114,7 +114,7 @@ check "workload_landing_zone_contract" {
 
 module "workload_landing_zone" {
   source   = "Azure/avm-ptn-alz-sub-vending/azure"
-  version  = "0.3.4"
+  version  = "0.4.1"
   for_each = var.workload_landing_zones
 
   location         = local.lz[each.key].location
