@@ -86,8 +86,10 @@ module "management" {
 #------------------------------------------------------------------------------
 module "hub_and_spoke" {
   source  = "Azure/avm-ptn-alz-connectivity-hub-and-spoke-vnet/azurerm"
-  version = "0.17.7"
+  version = "0.18.4"
   count   = local.hub_and_spoke_enabled ? 1 : 0
+
+  location = local.primary_location
 
   # Merging the RG module outputs creates an implicit dependency edge while
   # all names/IDs stay known at plan time (pattern used by the ALZ accelerator).
@@ -182,6 +184,8 @@ module "hub_and_spoke" {
   providers = {
     azurerm = azurerm.connectivity
     azapi   = azapi.connectivity
+    modtm   = modtm
+    random  = random
   }
 }
 
@@ -286,6 +290,7 @@ module "virtual_wan" {
   providers = {
     azurerm = azurerm.connectivity
     azapi   = azapi.connectivity
+    modtm   = modtm
   }
 }
 
@@ -294,7 +299,7 @@ module "virtual_wan" {
 #------------------------------------------------------------------------------
 module "alz" {
   source  = "Azure/avm-ptn-alz/azurerm"
-  version = "0.22.0"
+  version = "0.23.0"
 
   architecture_name  = var.architecture_name
   parent_resource_id = var.root_parent_management_group_id
