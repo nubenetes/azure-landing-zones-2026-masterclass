@@ -30,16 +30,22 @@ locals {
   ]...)
 }
 
-resource "azurerm_private_dns_zone_virtual_network_link" "spoke" {
+resource "azapi_resource" "spoke" {
   for_each = local.dns_zone_links
 
-  name                  = "link-${each.value.lz_key}"
-  resource_group_name   = provider::azapi::parse_resource_id("Microsoft.Network/privateDnsZones", each.value.zone_id).resource_group_name
-  private_dns_zone_name = provider::azapi::parse_resource_id("Microsoft.Network/privateDnsZones", each.value.zone_id).name
-  virtual_network_id    = module.workload_landing_zone[each.value.lz_key].virtual_network_resource_ids["spoke"]
-  registration_enabled  = false
-  resolution_policy     = "NxDomainRedirect"
-  tags                  = local.lz[each.value.lz_key].tags
+  type      = "Microsoft.Network/privateDnsZones/virtualNetworkLinks@2024-06-01"
+  name      = "link-${each.value.lz_key}"
+  parent_id = each.value.zone_id
+  location  = "global"
+  tags      = local.lz[each.value.lz_key].tags
 
-  provider = azurerm.connectivity
+  body = {
+    properties = {
+      registrationEnabled = false
+      resolutionPolicy    = "NxDomainRedirect"
+      virtualNetwork = {
+        id = module.workload_landing_zone[each.value.lz_key].virtual_network_resource_ids["spoke"]
+      }
+    }
+  }
 }
