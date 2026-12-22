@@ -184,6 +184,8 @@ module "hub_and_spoke" {
   providers = {
     azurerm = azurerm.connectivity
     azapi   = azapi.connectivity
+    modtm   = modtm
+    random  = random
   }
 }
 
@@ -288,6 +290,7 @@ module "virtual_wan" {
   providers = {
     azurerm = azurerm.connectivity
     azapi   = azapi.connectivity
+    modtm   = modtm
   }
 }
 
