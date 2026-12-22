@@ -294,7 +294,7 @@ module "virtual_wan" {
 #------------------------------------------------------------------------------
 module "alz" {
   source  = "Azure/avm-ptn-alz/azurerm"
-  version = "0.22.0"
+  version = "0.23.0"
 
   architecture_name  = var.architecture_name
   parent_resource_id = var.root_parent_management_group_id
