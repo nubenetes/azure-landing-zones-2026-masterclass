@@ -41,5 +41,7 @@ module "platform" {
     azapi.connectivity   = azapi.connectivity
     azurerm              = azurerm
     azurerm.connectivity = azurerm.connectivity
+    modtm                = modtm
+    random               = random
   }
 }
