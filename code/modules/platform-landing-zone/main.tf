@@ -89,6 +89,8 @@ module "hub_and_spoke" {
   version = "0.18.4"
   count   = local.hub_and_spoke_enabled ? 1 : 0
 
+  location = local.primary_location
+
   # Merging the RG module outputs creates an implicit dependency edge while
   # all names/IDs stay known at plan time (pattern used by the ALZ accelerator).
   hub_and_spoke_networks_settings = merge(
