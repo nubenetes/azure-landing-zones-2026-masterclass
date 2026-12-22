@@ -15,15 +15,22 @@ updates:
       - /code/day-0-bootstrap-oidc
       - /code/day-0-cicd-azure-devops
       - /code/day-0-cicd-hcp-terraform
-      - /code/modules/platform-landing-zone
       - /code/modules/workload-vending
-      - /code/day-1-platform-landing-zone
       - /code/day-2-workload-vending-operations
     schedule:
       interval: weekly
     open-pull-requests-limit: 10
+
+  - package-ecosystem: terraform
+    directories:
+      - /code/modules/platform-landing-zone
+      - /code/day-1-platform-landing-zone
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 10
     ignore:
-      # The ALZ Azure Verified Modules require AzureRM ~> 4.x; v5 is not
-      # supported yet (docs/02). Remove once the ALZ module index allows v5.
+      # The ALZ Azure Verified Modules (management, hub-and-spoke, vWAN) pin
+      # AzureRM ~> 4.x (< 5.0.0); v5 is not supported yet (docs/02). Remove
+      # once upstream ALZ AVM modules allow v5.
       - dependency-name: "hashicorp/azurerm"
-        update-types: ["version-update:semver-major"]
+        versions: [">= 5.0.0"]
