@@ -194,7 +194,7 @@ module "hub_and_spoke" {
 #------------------------------------------------------------------------------
 module "virtual_wan" {
   source  = "Azure/avm-ptn-alz-connectivity-virtual-wan/azurerm"
-  version = "0.18.2"
+  version = "0.19.0"
   count   = local.virtual_wan_enabled ? 1 : 0
 
   virtual_wan_settings = merge(
