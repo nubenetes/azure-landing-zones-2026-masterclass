@@ -9,7 +9,7 @@
 > 🧭 **Navigation**: [🏠 Masterclass Portal](../README.md) | [📚 Documentation Index](../README.md#4-documentation-index) | [➡️ Next: 02. IaC Provider Matrix](02-iac-provider-matrix.md)
 
 > 🎥 **Multimedia Sessions, Podcasts & Video Guides**:
-> - 🎙️ [**La nueva arquitectura de Azure Landing Zones**](https://www.youtube.com/watch?v=BKkvEATTGfo) (`25:54`, 🇪🇸 Spanish CC 20+) — *Masterclass de arquitectura en español: analogía de llaves maestras vs. permisos granulares, transición AVM y gobernanza.*
+> - 🎙️ [**La nueva arquitectura de Azure Landing Zones**](https://www.youtube.com/watch?v=cby_y52Z_1I) (`25:54`, 🇪🇸 Spanish CC 20+) — *Masterclass de arquitectura en español: analogía de llaves maestras vs. permisos granulares, transición AVM y gobernanza.*
 > - 📽️ [**The Cloud Metropolis: Azure Landing Zones Architecture Blueprint**](https://www.youtube.com/watch?v=u9rLpmpUf2Y) (`8:30`, 🇬🇧 English CC 20+) — *City planning analogy for enterprise cloud scale, multi-subscription isolation, and zoning governance.*
 > - 📽️ [**2026 Cloud Metropolis**](https://www.youtube.com/watch?v=i5aBiDuzXr8) (`9:51`, 🇬🇧 English CC 20+) — *Evolutionary architecture blueprint transforming fragmented cloud villages into an engineered enterprise cloud metropolis.*
 > - 📽️ [**Azure Landing Zones 2026: Next-Gen Enterprise Architecture Masterclass**](https://www.youtube.com/watch?v=LE568gOjCkY) (`8:03`, 🇬🇧 English CC 20+) — *Deep dive into the 2026 Microsoft CAF framework, platform vs. workload landing zones, and scalable foundations.*

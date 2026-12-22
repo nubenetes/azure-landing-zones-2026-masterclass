@@ -25,7 +25,7 @@
 #------------------------------------------------------------------------------
 module "connectivity_resource_groups" {
   source   = "Azure/avm-res-resources-resourcegroup/azurerm"
-  version  = "0.4.0"
+  version  = "0.5.0"
   for_each = local.connectivity_resource_groups
 
   name             = each.value.name
@@ -46,7 +46,7 @@ module "connectivity_resource_groups" {
 #------------------------------------------------------------------------------
 module "management" {
   source  = "Azure/avm-ptn-alz-management/azurerm"
-  version = "0.9.0"
+  version = "0.10.0"
 
   location                        = local.primary_location
   resource_group_name             = local.management_rg_name
@@ -190,7 +190,7 @@ module "hub_and_spoke" {
 #------------------------------------------------------------------------------
 module "virtual_wan" {
   source  = "Azure/avm-ptn-alz-connectivity-virtual-wan/azurerm"
-  version = "0.18.0"
+  version = "0.18.2"
   count   = local.virtual_wan_enabled ? 1 : 0
 
   virtual_wan_settings = merge(
@@ -294,7 +294,7 @@ module "virtual_wan" {
 #------------------------------------------------------------------------------
 module "alz" {
   source  = "Azure/avm-ptn-alz/azurerm"
-  version = "0.22.0"
+  version = "0.23.0"
 
   architecture_name  = var.architecture_name
   parent_resource_id = var.root_parent_management_group_id
